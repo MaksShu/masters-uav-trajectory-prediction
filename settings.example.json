@@ -1,0 +1,13 @@
+{
+  "detector_weights": "App/models/yolo/best.pt",
+  "trajectory_weights": "App/models/trajectory/multiscale_v19/best.pth",
+  "output_directory": "App/runs",
+  "mode": "analysis",
+  "device": "auto",
+  "model_hz": 30.0,
+  "history_points": 30,
+  "forecast_points": 60,
+  "camera_mode": "static",
+  "prediction_hz": 10.0,
+  "realtime_predictor": "transformer"
+}
